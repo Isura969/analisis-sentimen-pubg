@@ -1,0 +1,70 @@
+{
+    "jumlah_terbaca": 395988,
+    "dibuang_baris_rusak": 789,
+    "setelah_hapus_kosong_duplikat": 295514,
+    "max_rows": null,
+    "dibuang_kosong_setelah_preprocessing": 9829,
+    "jumlah_final": 285685,
+    "jumlah_train": 228548,
+    "jumlah_test": 57137,
+    "jumlah_sampel_tuning": 40000,
+    "distribusi_kelas_final": {
+        "positif": 168197,
+        "negatif": 117488
+    },
+    "tfidf": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "max_features": 30000
+    },
+    "cv_folds": 5,
+    "rf_max_samples": 0.25,
+    "model_terbaik_macro_f1": "Logistic Regression",
+    "hasil_evaluasi_model": [
+        {
+            "model": "Random Forest",
+            "accuracy": 0.8166337049547578,
+            "precision_macro": 0.8118507928970073,
+            "recall_macro": 0.8203140865385026,
+            "f1_macro": 0.8137298521280272,
+            "roc_auc": 0.8985412436777628,
+            "waktu_detik": 318.2317888736725,
+            "parameter_terbaik": {
+                "clf__min_samples_leaf": 2,
+                "clf__n_estimators": 200
+            },
+            "cv_macro_f1": 0.7977323256216471
+        },
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.849817106253391,
+            "precision_macro": 0.8441726045916216,
+            "recall_macro": 0.8480209731928865,
+            "f1_macro": 0.8458393819218559,
+            "roc_auc": 0.9208338673018518,
+            "waktu_detik": 19.701536893844604,
+            "parameter_terbaik": {
+                "clf__C": 1
+            },
+            "cv_macro_f1": 0.830482521486663
+        },
+        {
+            "model": "Linear SVM",
+            "accuracy": 0.8493970631989779,
+            "precision_macro": 0.8437588326044443,
+            "recall_macro": 0.8474589737783309,
+            "f1_macro": 0.8453724379403971,
+            "roc_auc": 0.9206265004078908,
+            "waktu_detik": 26.3585786819458,
+            "parameter_terbaik": {
+                "clf__C": 0.1
+            },
+            "cv_macro_f1": 0.8307879148543122
+        }
+    ]
+}
